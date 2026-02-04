@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #5c7f8f, #2c596c);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.container {
+    background: #15406b;
+    padding: 25px;
+    border-radius: 16px;
+    width: 600px; 
+    text-align: center;
+}
+
+
+.poppins-black {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.answer {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); 
+    gap: 12px;
+}
+
+
+.answer div {
+    background: #4e73aa;
+    padding: 14px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 
+        background 0.25s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
